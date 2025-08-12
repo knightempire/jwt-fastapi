@@ -7,4 +7,4 @@ app = FastAPI()
 # Create tables
 Base.metadata.create_all(bind=engine)
 
-app.include_router(router)
+app.include_router(router, prefix="/auth")
